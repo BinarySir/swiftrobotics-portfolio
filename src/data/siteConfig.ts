@@ -5,9 +5,11 @@ export const siteConfig: SiteConfig = {
   name: 'SwiftRobotics',
   tagline: 'Turning Ideas Into Practical Technology Solutions.',
   logoPath: logo,
+  email: 'contactswiftrobotics@gmail.com',
   contacts: {
-    whatsappPrimary: '+2347019789973',
-    whatsappSecondary: '+2348154536130',
+    whatsappPrimary: '+2348152921626',
+    
+    whatsappSecondary: '+2347019789973',
   },
   whatsappMessages: {
     general:

@@ -47,21 +47,21 @@ export function ContactPage() {
               <SectionHeading
                 eyebrow="WhatsApp"
                 title="Direct, simple, and fast."
-                description="We use WhatsApp as the primary contact channel so conversations can start quickly. Choose the primary number, or use the alternate if needed."
+                description="We use WhatsApp so conversations can start quickly. Choose either number to get in touch."
               />
               <div className="mt-8 space-y-4">
                 <a href={primaryUrl} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
                   <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-darkAlt text-brand-cyan ring-1 ring-white/5"><Phone size={18} aria-hidden="true" /></span>
                   <div>
-                    <p className="text-sm font-semibold text-brand-text">Primary WhatsApp</p>
+                    <p className="text-sm font-semibold text-brand-text">WhatsApp</p>
                     <p className="mt-1 text-sm font-semibold text-brand-text">{siteConfig.contacts.whatsappPrimary}</p>
                     <p className="mt-3 text-sm font-medium text-brand-text">Open chat <span aria-hidden="true" className="inline-block text-brand-cyan transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span></p>
                   </div>
                 </a>
                 <a href={secondaryUrl} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
-                  <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-lightAlt text-brand-text ring-1 ring-brand-border"><Phone size={18} aria-hidden="true" /></span>
+                  <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-darkAlt text-brand-cyan ring-1 ring-white/5"><Phone size={18} aria-hidden="true" /></span>
                   <div>
-                    <p className="text-sm font-semibold text-brand-text">Alternate WhatsApp</p>
+                    <p className="text-sm font-semibold text-brand-text">WhatsApp</p>
                     <p className="mt-1 text-sm font-semibold text-brand-text">{siteConfig.contacts.whatsappSecondary}</p>
                     <p className="mt-3 text-sm font-medium text-brand-text">Open chat <span aria-hidden="true" className="inline-block text-brand-cyan transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span></p>
                   </div>
@@ -84,7 +84,11 @@ export function ContactPage() {
                 <a href={projectUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md bg-brand-dark px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-brand-darkSoft">
                   <MessageCircle size={18} aria-hidden="true" /> Start a project enquiry
                 </a>
-                <p className="mt-4 text-xs leading-5 text-slate-500">Email and social links will be added here when verified.</p>
+                {siteConfig.email && (
+                  <p className="mt-4 text-xs leading-5 text-slate-500">
+                    Email: <a className="underline underline-offset-2 transition-colors hover:text-brand-text" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+                  </p>
+                )}
               </div>
             </div>
           </Reveal>

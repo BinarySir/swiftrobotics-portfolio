@@ -30,8 +30,8 @@ export function Footer() {
         <div>
           <p className="font-heading text-sm font-semibold text-white">Contact</p>
           <ul className="mt-4 space-y-3 text-sm">
-            <li><a className="transition-colors hover:text-white" href={primary} target="_blank" rel="noopener noreferrer">WhatsApp (Primary): {siteConfig.contacts.whatsappPrimary}</a></li>
-            <li><a className="transition-colors hover:text-white" href={secondary} target="_blank" rel="noopener noreferrer">WhatsApp (Alternate): {siteConfig.contacts.whatsappSecondary}</a></li>
+            <li><a className="transition-colors hover:text-white" href={primary} target="_blank" rel="noopener noreferrer">WhatsApp/Phone: {siteConfig.contacts.whatsappPrimary}</a></li>
+            <li><a className="transition-colors hover:text-white" href={secondary} target="_blank" rel="noopener noreferrer">WhatsApp/Phone: {siteConfig.contacts.whatsappSecondary}</a></li>
           </ul>
           <p className="mt-5 text-xs leading-5 text-slate-500">For project enquiries, include your goal, timeline, and any relevant context.</p>
         </div>
@@ -39,7 +39,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <Container className="flex flex-col gap-2 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <p>Built with care for practical engineering work.</p>
+          <p>Built with care from concept to solution</p>
         </Container>
       </div>
     </footer>
