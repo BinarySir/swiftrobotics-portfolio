@@ -32,6 +32,7 @@ export function Footer() {
           <ul className="mt-4 space-y-3 text-sm">
             <li><a className="transition-colors hover:text-white" href={primary} target="_blank" rel="noopener noreferrer">WhatsApp/Phone: {siteConfig.contacts.whatsappPrimary}</a></li>
             <li><a className="transition-colors hover:text-white" href={secondary} target="_blank" rel="noopener noreferrer">WhatsApp/Phone: {siteConfig.contacts.whatsappSecondary}</a></li>
+            {siteConfig.email && <li><a className="break-all transition-colors hover:text-white" href={`mailto:${siteConfig.email}`}>Email: {siteConfig.email}</a></li>}
           </ul>
           <p className="mt-5 text-xs leading-5 text-slate-500">For project enquiries, include your goal, timeline, and any relevant context.</p>
         </div>

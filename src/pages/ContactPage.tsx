@@ -1,4 +1,4 @@
-﻿import { MessageCircle, Phone } from 'lucide-react'
+﻿import { Mail, MessageCircle, Phone } from 'lucide-react'
 import { Container } from '../components/common/Container'
 import { PageHero } from '../components/common/PageHero'
 import { SectionHeading } from '../components/common/SectionHeading'
@@ -45,9 +45,9 @@ export function ContactPage() {
           <Reveal>
             <div>
               <SectionHeading
-                eyebrow="WhatsApp"
-                title="Direct, simple, and fast."
-                description="We use WhatsApp so conversations can start quickly. Choose either number to get in touch."
+                eyebrow="Contact options"
+                title="Choose how to reach us."
+                description="WhatsApp is the fastest way to start a conversation. Email us if you prefer to share more detail."
               />
               <div className="mt-8 space-y-4">
                 <a href={primaryUrl} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
@@ -66,6 +66,16 @@ export function ContactPage() {
                     <p className="mt-3 text-sm font-medium text-brand-text">Open chat <span aria-hidden="true" className="inline-block text-brand-cyan transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span></p>
                   </div>
                 </a>
+                {siteConfig.email && (
+                  <a href={`mailto:${siteConfig.email}`} className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
+                    <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-darkAlt text-brand-cyan ring-1 ring-white/5"><Mail size={18} aria-hidden="true" /></span>
+                    <div className="min-w-0">
+                      <p className="text-sm font-semibold text-brand-text">Email</p>
+                      <p className="mt-1 break-all text-sm font-semibold text-brand-text">{siteConfig.email}</p>
+                      <p className="mt-3 text-sm font-medium text-brand-text">Send an email <span aria-hidden="true" className="inline-block text-brand-cyan transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span></p>
+                    </div>
+                  </a>
+                )}
               </div>
             </div>
           </Reveal>
@@ -84,11 +94,6 @@ export function ContactPage() {
                 <a href={projectUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md bg-brand-dark px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-brand-darkSoft">
                   <MessageCircle size={18} aria-hidden="true" /> Start a project enquiry
                 </a>
-                {siteConfig.email && (
-                  <p className="mt-4 text-xs leading-5 text-slate-500">
-                    Email: <a className="underline underline-offset-2 transition-colors hover:text-brand-text" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
-                  </p>
-                )}
               </div>
             </div>
           </Reveal>
