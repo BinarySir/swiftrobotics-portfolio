@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600" role="img" aria-label="Mobile app interface placeholder">
+  <rect width="900" height="1600" fill="#0b121c"/>
+  <rect x="90" y="70" width="720" height="1460" rx="56" fill="#111a25" stroke="#2a3748" stroke-width="4"/>
+  <rect x="330" y="100" width="240" height="28" rx="14" fill="#1e2a3a"/>
+  <text x="170" y="220" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#8a98aa">SwiftRobotics demo</text>
+  <text x="170" y="280" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Device status</text>
+  <text x="170" y="325" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#8a98aa">Mobile screen placeholder (portrait)</text>
+  <rect x="150" y="390" width="600" height="220" rx="24" fill="#172130"/>
+  <circle cx="250" cy="500" r="72" fill="none" stroke="#00d9ee" stroke-width="16"/>
+  <circle cx="250" cy="500" r="72" fill="none" stroke="#263244" stroke-width="16" stroke-dasharray="320 452" stroke-dashoffset="-130"/>
+  <text x="380" y="485" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#8a98aa">SYSTEM HEALTH</text>
+  <text x="380" y="545" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" fill="#eef4fb">92%</text>
+  <rect x="150" y="650" width="285" height="170" rx="20" fill="#172130"/>
+  <rect x="465" y="650" width="285" height="170" rx="20" fill="#172130"/>
+  <text x="185" y="705" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8a98aa">TEMPERATURE</text>
+  <text x="185" y="770" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#eef4fb">36°C</text>
+  <text x="500" y="705" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8a98aa">BATTERY</text>
+  <text x="500" y="770" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#00d9ee">84%</text>
+  <text x="170" y="900" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#eef4fb">Recent activity</text>
+  <rect x="150" y="940" width="600" height="92" rx="16" fill="#172130"/>
+  <rect x="150" y="1050" width="600" height="92" rx="16" fill="#172130"/>
+  <rect x="150" y="1160" width="600" height="92" rx="16" fill="#172130"/>
+  <circle cx="196" cy="986" r="8" fill="#00d9ee"/><text x="225" y="995" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e6edf5">Sensor sync completed</text>
+  <circle cx="196" cy="1096" r="8" fill="#34d399"/><text x="225" y="1105" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e6edf5">Threshold check passed</text>
+  <circle cx="196" cy="1206" r="8" fill="#fbbf24"/><text x="225" y="1215" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e6edf5">Maintenance reminder</text>
+  <rect x="150" y="1325" width="600" height="96" rx="18" fill="#00d9ee"/>
+  <text x="365" y="1385" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#0b121c">View details</text>
+  <text x="250" y="1520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6b7c90">Replace with real mobile screenshot</text>
+</svg>

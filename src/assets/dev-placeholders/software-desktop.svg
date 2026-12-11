@@ -1,0 +1,51 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Desktop software interface placeholder">
+  <defs>
+    <style>
+      .bg{fill:#0f1722}.panel{fill:#171f2b}.panel2{fill:#111a25}.line{stroke:#263244;stroke-width:1}.muted{fill:#8a98aa}.text{fill:#e6edf5}.cyan{fill:#00d9ee}.cyan2{fill:#0aa8b8}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="1000" rx="0"/>
+  <rect x="48" y="48" width="1504" height="904" rx="14" fill="#0b121c" stroke="#263244"/>
+  <rect x="48" y="48" width="1504" height="56" rx="14" class="panel"/>
+  <rect x="48" y="90" width="1504" height="14" fill="#171f2b"/>
+  <circle cx="82" cy="76" r="7" fill="#f87171"/><circle cx="106" cy="76" r="7" fill="#fbbf24"/><circle cx="130" cy="76" r="7" fill="#34d399"/>
+  <text x="760" y="82" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#8a98aa">Operations Dashboard — Development Placeholder</text>
+  <rect x="80" y="136" width="220" height="784" rx="10" class="panel"/>
+  <rect x="104" y="176" width="120" height="10" rx="5" fill="#314155"/>
+  <rect x="104" y="230" width="172" height="40" rx="8" fill="#1e2a3a"/>
+  <rect x="118" y="246" width="90" height="8" rx="4" class="cyan"/>
+  <rect x="104" y="286" width="172" height="40" rx="8" fill="#111a25"/>
+  <rect x="118" y="302" width="72" height="8" rx="4" fill="#6b7c90"/>
+  <rect x="104" y="342" width="172" height="40" rx="8" fill="#111a25"/>
+  <rect x="118" y="358" width="96" height="8" rx="4" fill="#6b7c90"/>
+  <rect x="104" y="398" width="172" height="40" rx="8" fill="#111a25"/>
+  <rect x="118" y="414" width="64" height="8" rx="4" fill="#6b7c90"/>
+  <rect x="332" y="136" width="1188" height="120" rx="10" class="panel"/>
+  <text x="372" y="186" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" class="text">System overview</text>
+  <text x="372" y="222" font-family="Arial, Helvetica, sans-serif" font-size="16" class="muted">Sample interface layout for portfolio demonstration. Replace with real project screenshot.</text>
+  <rect x="1288" y="176" width="192" height="44" rx="8" fill="#00d9ee"/>
+  <text x="1338" y="204" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0b121c">New record</text>
+  <rect x="332" y="288" width="280" height="140" rx="10" class="panel"/>
+  <rect x="636" y="288" width="280" height="140" rx="10" class="panel"/>
+  <rect x="940" y="288" width="280" height="140" rx="10" class="panel"/>
+  <rect x="1244" y="288" width="276" height="140" rx="10" class="panel"/>
+  <text x="364" y="334" font-family="Arial, Helvetica, sans-serif" font-size="14" class="muted">ACTIVE UNITS</text>
+  <text x="364" y="388" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" class="text">24</text>
+  <text x="668" y="334" font-family="Arial, Helvetica, sans-serif" font-size="14" class="muted">PENDING TASKS</text>
+  <text x="668" y="388" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" class="text">08</text>
+  <text x="972" y="334" font-family="Arial, Helvetica, sans-serif" font-size="14" class="muted">SYNC STATUS</text>
+  <text x="972" y="388" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" class="cyan">Online</text>
+  <text x="1276" y="334" font-family="Arial, Helvetica, sans-serif" font-size="14" class="muted">LAST UPDATE</text>
+  <text x="1276" y="388" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" class="text">2 min</text>
+  <rect x="332" y="460" width="744" height="460" rx="10" class="panel"/>
+  <text x="372" y="506" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" class="text">Activity trend</text>
+  <polyline points="380,840 470,780 560,800 650,700 740,730 830,620 920,660 1010,560" fill="none" stroke="#00d9ee" stroke-width="4"/>
+  <polyline points="380,860 470,830 560,845 650,790 740,805 830,760 920,770 1010,720" fill="none" stroke="#4b647d" stroke-width="3"/>
+  <line x1="380" y1="560" x2="1010" y2="560" class="line"/><line x1="380" y1="640" x2="1010" y2="640" class="line"/><line x1="380" y1="720" x2="1010" y2="720" class="line"/><line x1="380" y1="800" x2="1010" y2="800" class="line"/>
+  <rect x="1108" y="460" width="412" height="460" rx="10" class="panel"/>
+  <text x="1148" y="506" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" class="text">Recent events</text>
+  <rect x="1148" y="540" width="332" height="64" rx="8" class="panel2"/><rect x="1168" y="560" width="10" height="10" rx="5" class="cyan"/><text x="1192" y="570" font-family="Arial, Helvetica, sans-serif" font-size="14" class="text">Device synced</text><text x="1192" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12" class="muted">Log entry placeholder</text>
+  <rect x="1148" y="620" width="332" height="64" rx="8" class="panel2"/><rect x="1168" y="640" width="10" height="10" rx="5" fill="#34d399"/><text x="1192" y="650" font-family="Arial, Helvetica, sans-serif" font-size="14" class="text">Report generated</text><text x="1192" y="672" font-family="Arial, Helvetica, sans-serif" font-size="12" class="muted">Log entry placeholder</text>
+  <rect x="1148" y="700" width="332" height="64" rx="8" class="panel2"/><rect x="1168" y="720" width="10" height="10" rx="5" fill="#fbbf24"/><text x="1192" y="730" font-family="Arial, Helvetica, sans-serif" font-size="14" class="text">Inspection queued</text><text x="1192" y="752" font-family="Arial, Helvetica, sans-serif" font-size="12" class="muted">Log entry placeholder</text>
+  <rect x="1148" y="780" width="332" height="64" rx="8" class="panel2"/><rect x="1168" y="800" width="10" height="10" rx="5" class="cyan"/><text x="1192" y="810" font-family="Arial, Helvetica, sans-serif" font-size="14" class="text">User action recorded</text><text x="1192" y="832" font-family="Arial, Helvetica, sans-serif" font-size="12" class="muted">Log entry placeholder</text>
+</svg>

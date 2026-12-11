@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="AI detection output placeholder">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#7a8ea3"/><stop offset="100%" stop-color="#3f4f5f"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#24303c"/>
+  <rect x="0" y="0" width="1600" height="620" fill="url(#sky)"/>
+  <rect x="0" y="560" width="1600" height="440" fill="#5b5a52"/>
+  <rect x="0" y="760" width="1600" height="240" fill="#3f3f3a"/>
+  <rect x="120" y="220" width="280" height="340" fill="#8b9298"/>
+  <rect x="470" y="160" width="360" height="400" fill="#98a1aa"/>
+  <rect x="920" y="260" width="220" height="300" fill="#7f8790"/>
+  <rect x="1210" y="190" width="260" height="370" fill="#9099a3"/>
+  <g fill="#2d3742" opacity="0.7">
+    <rect x="160" y="270" width="50" height="60"/><rect x="240" y="270" width="50" height="60"/><rect x="160" y="360" width="50" height="60"/><rect x="240" y="360" width="50" height="60"/>
+    <rect x="520" y="220" width="60" height="70"/><rect x="610" y="220" width="60" height="70"/><rect x="700" y="220" width="60" height="70"/>
+  </g>
+  <rect x="760" y="520" width="260" height="270" fill="none" stroke="#00d9ee" stroke-width="5"/>
+  <text x="760" y="505" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#00d9ee">person 0.94</text>
+  <rect x="1085" y="560" width="360" height="230" fill="none" stroke="#34d399" stroke-width="5"/>
+  <text x="1085" y="545" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#34d399">vehicle 0.91</text>
+  <rect x="260" y="590" width="220" height="210" fill="none" stroke="#fbbf24" stroke-width="5"/>
+  <text x="260" y="575" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">helmet 0.88</text>
+  <rect x="40" y="40" width="470" height="170" rx="10" fill="#0b121c" fill-opacity="0.72" stroke="#314155"/>
+  <text x="70" y="90" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#eef4fb">Model inference output</text>
+  <text x="70" y="132" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#c7d2de">Detection overlay placeholder (contain)</text>
+  <text x="70" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#8a98aa">Replace with real AI/ML project visual</text>
+</svg>

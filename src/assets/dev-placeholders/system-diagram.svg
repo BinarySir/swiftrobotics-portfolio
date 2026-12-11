@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-label="Technical system diagram placeholder">
+  <rect width="1600" height="1100" fill="#f6f8fb"/>
+  <text x="120" y="100" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#111827">System Architecture (Placeholder)</text>
+  <text x="120" y="140" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#64748b">Neutral diagram for development preview — replace with real project diagram.</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+    <style>.box{fill:#fff;stroke:#cbd5e1;stroke-width:2}.box2{fill:#0f1722;stroke:#0f1722;stroke-width:2}.label{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111827;font-weight:700}.small{font-family:Arial,Helvetica,sans-serif;font-size:16px;fill:#64748b}.labelw{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#ffffff;font-weight:700}.smallw{font-family:Arial,Helvetica,sans-serif;font-size:16px;fill:#cbd5e1}</style>
+  </defs>
+  <rect class="box" x="120" y="260" width="320" height="140" rx="10"/>
+  <text class="label" x="170" y="320">Input source</text><text class="small" x="170" y="355">Sensors / user / data feed</text>
+  <rect class="box2" x="560" y="240" width="360" height="180" rx="10"/>
+  <text class="labelw" x="640" y="315">Processing core</text><text class="smallw" x="625" y="352">Control logic / API / model</text>
+  <rect class="box" x="1040" y="260" width="320" height="140" rx="10"/>
+  <text class="label" x="1110" y="320">Output layer</text><text class="small" x="1095" y="355">Dashboard / action / report</text>
+  <rect class="box" x="560" y="560" width="360" height="140" rx="10"/>
+  <text class="label" x="650" y="620">Data storage</text><text class="small" x="650" y="655">Logs / records / files</text>
+  <rect class="box" x="560" y="800" width="360" height="140" rx="10"/>
+  <text class="label" x="620" y="860">Monitoring &amp; alerts</text><text class="small" x="640" y="895">Status / notifications</text>
+  <line x1="440" y1="330" x2="560" y2="330" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="920" y1="330" x2="1040" y2="330" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="740" y1="420" x2="740" y2="560" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="740" y1="700" x2="740" y2="800" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="1040" y1="380" x2="920" y2="560" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <text class="small" x="980" y="500">events</text>
+</svg>

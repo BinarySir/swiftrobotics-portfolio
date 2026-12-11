@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" role="img" aria-label="IoT device and monitoring dashboard placeholder">
+  <rect width="1600" height="1067" fill="#eef2f6"/>
+  <rect x="80" y="90" width="860" height="560" rx="18" fill="#111a25" stroke="#2a3748"/>
+  <text x="130" y="155" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#eef4fb">Device monitor (web)</text>
+  <text x="130" y="190" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#8a98aa">Development placeholder</text>
+  <rect x="130" y="240" width="350" height="170" rx="12" fill="#172130"/>
+  <rect x="510" y="240" width="380" height="170" rx="12" fill="#172130"/>
+  <rect x="130" y="440" width="760" height="160" rx="12" fill="#172130"/>
+  <polyline points="170,560 280,520 390,540 500,470 610,500 720,430 840,455" fill="none" stroke="#00d9ee" stroke-width="5"/>
+  <text x="165" y="290" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#8a98aa">POWER</text>
+  <text x="165" y="350" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#00d9ee">ON</text>
+  <text x="545" y="290" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#8a98aa">ALERTS</text>
+  <text x="545" y="350" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">0</text>
+  <rect x="1030" y="180" width="430" height="760" rx="34" fill="#e7ecef" stroke="#9aa7b5" stroke-width="8"/>
+  <rect x="1085" y="290" width="320" height="110" rx="14" fill="#d7dde5"/>
+  <rect x="1085" y="430" width="150" height="120" rx="14" fill="#d7dde5"/>
+  <rect x="1255" y="430" width="150" height="120" rx="14" fill="#d7dde5"/>
+  <circle cx="1245" cy="760" r="90" fill="none" stroke="#2a7a66" stroke-width="16"/>
+  <circle cx="1245" cy="760" r="16" fill="#2a7a66"/>
+  <text x="1120" y="905" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#526070">IoT device placeholder</text>
+  <text x="420" y="1000" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#64748b">Replace with real hardware + dashboard photo</text>
+</svg>

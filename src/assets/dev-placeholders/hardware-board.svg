@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" role="img" aria-label="Hardware prototype placeholder photograph style">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#3a3f46"/><stop offset="100%" stop-color="#161a1f"/></linearGradient>
+    <linearGradient id="b" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#2c7a5a"/><stop offset="100%" stop-color="#184735"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1067" fill="url(#g)"/>
+  <ellipse cx="800" cy="860" rx="560" ry="90" fill="#000" opacity="0.28"/>
+  <rect x="300" y="260" width="1000" height="560" rx="28" fill="url(#b)" stroke="#7fd3aa" stroke-opacity="0.35" stroke-width="3"/>
+  <rect x="360" y="330" width="260" height="180" rx="10" fill="#1f2933" stroke="#94a3b8" stroke-opacity="0.4"/>
+  <rect x="690" y="330" width="180" height="180" rx="90" fill="#1a2028" stroke="#64748b"/>
+  <circle cx="780" cy="420" r="48" fill="#11161c" stroke="#00d9ee" stroke-width="4"/>
+  <circle cx="780" cy="420" r="10" fill="#00d9ee"/>
+  <rect x="940" y="340" width="280" height="90" rx="8" fill="#11161c" stroke="#64748b"/>
+  <g fill="#d7dde5">
+    <rect x="970" y="358" width="10" height="54" rx="2"/><rect x="995" y="358" width="10" height="54" rx="2"/><rect x="1020" y="358" width="10" height="54" rx="2"/><rect x="1045" y="358" width="10" height="54" rx="2"/><rect x="1070" y="358" width="10" height="54" rx="2"/><rect x="1095" y="358" width="10" height="54" rx="2"/><rect x="1120" y="358" width="10" height="54" rx="2"/><rect x="1145" y="358" width="10" height="54" rx="2"/><rect x="1170" y="358" width="10" height="54" rx="2"/>
+  </g>
+  <rect x="410" y="610" width="520" height="120" rx="10" fill="#11161c" stroke="#64748b"/>
+  <text x="455" y="682" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#8ee7f0">MCU / SENSOR BOARD</text>
+  <g stroke="#cbd5e1" stroke-width="4" stroke-linecap="round">
+    <line x1="620" y1="420" x2="690" y2="420"/><line x1="870" y1="420" x2="940" y2="385"/><line x1="870" y1="430" x2="940" y2="405"/><line x1="520" y1="510" x2="520" y2="610"/><line x1="560" y1="510" x2="560" y2="610"/>
+  </g>
+  <g fill="#f8fafc" opacity="0.9">
+    <circle cx="360" cy="320" r="8"/><circle cx="1240" cy="320" r="8"/><circle cx="360" cy="760" r="8"/><circle cx="1240" cy="760" r="8"/>
+  </g>
+  <rect x="1080" y="600" width="150" height="150" rx="10" fill="#202833" stroke="#64748b"/>
+  <circle cx="1155" cy="675" r="44" fill="#0f141a" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="1155" cy="675" r="10" fill="#94a3b8"/>
+  <text x="520" y="980" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#d7dde5">Hardware prototype placeholder — replace with real project photo</text>
+</svg>
