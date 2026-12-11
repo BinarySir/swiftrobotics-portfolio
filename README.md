@@ -27,7 +27,7 @@ The Vite dev server URL is printed in the terminal (typically `http://localhost:
 ## Checks and production build
 
 ```bash
-npm run typecheck   # TypeScript (tsc --noEmit)
+npm run typecheck   # TypeScript project references (tsc -b)
 npm run lint        # ESLint
 npm run build       # tsc -b && vite build
 npm run preview     # preview the production build locally
