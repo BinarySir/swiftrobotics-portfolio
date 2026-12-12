@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Circuit schematic placeholder diagram">
+  <rect width="1600" height="1000" fill="#f6f8fb"/>
+  <text x="110" y="100" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#111827">Circuit Schematic (Placeholder)</text>
+  <text x="110" y="140" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#64748b">Neutral schematic for development preview - replace with the real project schematic.</text>
+  <defs>
+    <marker id="dot" markerWidth="6" markerHeight="6" refX="3" refY="3"><circle cx="3" cy="3" r="3" fill="#64748b"/></marker>
+  </defs>
+  <g stroke="#94a3b8" stroke-width="3" fill="none">
+    <path d="M190 320H340"/>
+    <path d="M520 320H700"/>
+    <path d="M880 320H1060"/>
+    <path d="M1190 320H1410"/>
+    <path d="M700 320V500H880"/>
+    <path d="M520 320V620H700"/>
+    <path d="M300 620H520"/>
+    <path d="M1060 320V620H880"/>
+    <path d="M1190 620H1410"/>
+    <path d="M700 620H880"/>
+    <path d="M340 620V760H1410V620"/>
+  </g>
+  <g fill="#ffffff" stroke="#cbd5e1" stroke-width="2">
+    <rect x="340" y="260" width="180" height="120" rx="8"/>
+    <rect x="700" y="260" width="180" height="120" rx="8"/>
+    <rect x="1060" y="260" width="180" height="120" rx="8"/>
+    <rect x="700" y="440" width="180" height="120" rx="8"/>
+    <rect x="340" y="680" width="180" height="120" rx="8"/>
+    <rect x="700" y="680" width="180" height="120" rx="8"/>
+    <rect x="1060" y="680" width="180" height="120" rx="8"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="430" y="315" font-size="20" font-weight="700" fill="#111827">Power</text>
+    <text x="430" y="345" font-size="14" fill="#64748b">5V input</text>
+    <text x="790" y="315" font-size="20" font-weight="700" fill="#111827">Controller</text>
+    <text x="790" y="345" font-size="14" fill="#64748b">MCU</text>
+    <text x="1150" y="315" font-size="20" font-weight="700" fill="#111827">Sensor</text>
+    <text x="1150" y="345" font-size="14" fill="#64748b">I2C bus</text>
+    <text x="790" y="495" font-size="20" font-weight="700" fill="#111827">Driver</text>
+    <text x="790" y="525" font-size="14" fill="#64748b">relay / motor</text>
+    <text x="430" y="735" font-size="20" font-weight="700" fill="#111827">Input</text>
+    <text x="430" y="765" font-size="14" fill="#64748b">button / keypad</text>
+    <text x="790" y="735" font-size="20" font-weight="700" fill="#0aa8b8">Protection</text>
+    <text x="790" y="765" font-size="14" fill="#64748b">fuse / filter</text>
+    <text x="1150" y="735" font-size="20" font-weight="700" fill="#111827">Output</text>
+    <text x="1150" y="765" font-size="14" fill="#64748b">actuator / LED</text>
+  </g>
+  <g fill="#64748b">
+    <circle cx="520" cy="320" r="5"/><circle cx="700" cy="320" r="5"/><circle cx="880" cy="320" r="5"/><circle cx="1060" cy="320" r="5"/>
+    <circle cx="700" cy="620" r="5"/><circle cx="880" cy="620" r="5"/><circle cx="520" cy="620" r="5"/><circle cx="1060" cy="620" r="5"/>
+    <circle cx="340" cy="620" r="5"/><circle cx="1410" cy="620" r="5"/><circle cx="340" cy="760" r="5"/><circle cx="1410" cy="760" r="5"/>
+  </g>
+</svg>

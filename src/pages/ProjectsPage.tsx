@@ -7,7 +7,7 @@ import { ProjectFilter } from '../components/projects/ProjectFilter'
 import { EmptyState } from '../components/common/EmptyState'
 import { Reveal } from '../components/common/Reveal'
 import { getVisibleProjects } from '../data/projects'
-import { categoryLabels } from '../data/siteConfig'
+import { categoryIds, categoryLabels } from '../data/categories'
 import type { ProjectCategory } from '../types'
 
 type FilterValue = 'all' | ProjectCategory
@@ -20,8 +20,7 @@ export function ProjectsPage() {
   const categories = useMemo(() => {
     const set = new Set<ProjectCategory>()
     for (const p of all) set.add(p.category)
-    const order: ProjectCategory[] = ['software-development', 'ai-machine-learning', 'hardware-embedded-systems', 'research-documentation', 'other-engineering']
-    return order.filter((c) => set.has(c))
+    return categoryIds.filter((c) => set.has(c))
   }, [all])
 
   const filtered = useMemo(() => {
@@ -40,7 +39,7 @@ export function ProjectsPage() {
     <div>
       <PageHero
         eyebrow="Projects"
-        title="Work built across disciplines."
+        title="Work we have built across disciplines."
         description="A selection of software, AI/ML, hardware, prototyping, and documentation work. Each project shows the problem, the approach, and SwiftRobotics' role."
       />
 

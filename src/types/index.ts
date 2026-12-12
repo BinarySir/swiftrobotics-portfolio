@@ -23,6 +23,7 @@ export type Project = {
   slug: string
   title: string
   category: ProjectCategory
+  secondaryCategories?: ProjectCategory[]
   projectType: ProjectType
   shortDescription: string
   overview: string

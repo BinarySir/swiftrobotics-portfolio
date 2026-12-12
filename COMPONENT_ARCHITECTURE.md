@@ -97,8 +97,8 @@ src/
 - `ProjectCard`: concise project preview.
 - `ProjectGrid`: responsive collection of cards.
 - `ProjectFilter`: category filtering with accessible controls.
-- `ProjectGallery`: responsive mixed-media gallery honoring per-image presentation metadata.
-- `ProjectDetailsLayout`: reusable detail sections; omit optional sections when content is missing.
+- `ProjectGallery`: responsive mixed-media gallery honoring per-image presentation metadata. Renders any number of images with an adaptive layout (single, paired, balanced grid, or featured-plus-grid) and an accessible lightbox with previous/next, counter, captions and keyboard controls.
+- `ProjectDetailsLayout`: reusable detail sections; omit optional sections when content is missing. Shows the primary category prominently and lists meaningful secondary categories only when present.
 
 ### Services and team
 - `ServiceCard` / `ServiceGrid`: present approved service data.

@@ -84,6 +84,8 @@ Edit `src/data/projects.ts`.
 - Use real, approved content only. Do not invent titles, results, metrics, client names, testimonials, or media.
 - For images, prefer storing real project media under `src/assets/images/projects/<slug>/` and import them, or under `public/images/projects/<slug>/` for static paths.
 - Each gallery image should include accurate `alt`, and set `displayMode`/`aspectRatio`/`position` as needed.
+- `category` is the project's single primary category (used on cards and category filters). Add optional `secondaryCategories` only when another discipline is meaningfully involved; valid IDs live in `src/data/categories.ts`.
+- A project's `gallery` array may contain any number of images. The project details page shows every valid image and adapts its layout to the count; the Projects listing still uses only the first image as the cover.
 
 Development placeholders:
 

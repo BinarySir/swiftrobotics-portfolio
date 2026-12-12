@@ -299,3 +299,59 @@ ode node_modules/vite/bin/vite.js build — PASS.
 
 ## 14. Next action
 - User to run manual final check if desired, then deploy via Vercel using README steps. After first deploy, verify deep links, WhatsApp links, and absence of placeholder content on production URL.
+
+## 15. Project details gallery enhancement (2026-12-12)
+
+### What changed
+- `src/components/projects/ProjectGallery.tsx`: rebuilt as an adaptive multi-image gallery. It renders every valid image in `project.gallery` and switches layout by count: single image (centered, portrait-aware), paired two-column, balanced three-column, or featured image plus two-column grid for 4+ landscape-led galleries. Portrait-led galleries use a uniform grid so screenshots are not blown up full width.
+- Added an accessible lightbox opened from any image: previous/next navigation, image counter, captions, Escape to close, Left/Right arrow keys, focus trapping, focus restoration, body scroll lock, and graceful "image unavailable" fallbacks.
+- Preserved per-image `alt`, `caption`, `displayMode`, `aspectRatio` and `position`; no data model changes were required.
+- `src/data/projects.ts`: expanded dev-only sample galleries to cover 1, 2, 3 and 5 images. Added 6 new visually distinct SVG placeholders under `src/assets/dev-placeholders/` (hardware enclosure, sensor module, circuit schematic, testing rig, mobile activity, mobile alerts).
+- `README.md` / `COMPONENT_ARCHITECTURE.md`: documented that `gallery` supports any number of images and that the listing still uses only the first image as cover.
+
+### Why only one image appeared
+The data model and `ProjectDetailsLayout` already passed the full `gallery` array, and the old component already mapped over it. Most dev sample projects simply contained a single image, and the old gallery was a plain two-column grid with no prominent main image or lightbox. The new layout and varied sample data make multi-image galleries visible and testable.
+
+### Sample gallery counts (dev only)
+- 1 image: `ph-ai-01`, `ph-research-01`, `ph-other-01`, `ph-ai-02`
+- 2 images: `ph-software-01`
+- 3 images: `ph-hardware-01`, `ph-mobile-01`
+- 5 images: `ph-hardware-02`
+
+### Placeholder safety
+- All sample records remain inside the `import.meta.env.DEV` branch in `src/data/projects.ts`.
+- Placeholder SVGs remain under `src/assets/dev-placeholders/` (not `public/`) and are referenced only as dev-gated string paths.
+- Production build output contains no placeholder SVGs and no sample project/placeholder strings.
+
+### Verification (executed, passed)
+- `npm run typecheck` PASS.
+- `npm run lint` PASS.
+- `npm run build` PASS; `dist/` contains only app assets plus logo/favicon, with no dev-placeholder media.
+- `git diff --check` clean (only expected CRLF advisory warnings).
+
+## 16. Primary and secondary project categories (2026-12-12)
+
+### What changed
+- `src/types/index.ts`: added optional `secondaryCategories?: ProjectCategory[]`. Existing `category` remains the single primary category.
+- `src/data/categories.ts`: new single source of truth for category IDs, labels and descriptions, plus `isProjectCategory`, `getSecondaryCategoryLabels` and `validateProjectCategories`.
+- `src/data/siteConfig.ts`: removed the old category label/description definitions; keeps site config and project-type labels.
+- `src/data/projects.ts`: added DEV-only validation of primary/secondary category assignments. Assigned secondary categories to the two real multidisciplinary projects.
+- `ProjectCard.tsx`: shows exactly one category label — the primary category — overlaid at the top-left of the card image. Secondary categories do not appear on cards.
+- `ProjectDetailsLayout.tsx`: primary category uses the previous light outlined badge above the title; optional secondary categories appear as a restrained "Also involves" line only when present.
+- `ProjectFilter.tsx` / `ProjectsPage.tsx`: read category labels from `categories.ts`; filter order comes from `categoryIds`. Category filtering remains primary-only.
+- `README.md`, `DATA_MODEL.md`, `COMPONENT_ARCHITECTURE.md`: documented the primary/secondary rules.
+
+### Category assignments
+- `smart-multi-seed-planting-controller`: primary `hardware-embedded-systems`; secondary `ai-machine-learning` (ANFIS model is central to the control decisions).
+- `iot-smart-livestock-collar-estrus-health-monitoring`: primary `hardware-embedded-systems`; secondaries `ai-machine-learning` and `software-development` (ML classification and the Flask/browser dashboard are significant deliverables).
+
+### Validation
+- `validateProjectCategories` runs on module load in development and reports unknown IDs, primary repeats, and duplicate secondary categories via `console.error`.
+- UI helper defensively filters invalid/duplicate/primary-repeating secondary entries before display.
+
+### Verification (executed, passed)
+- `npm run typecheck` PASS.
+- `npm run lint` PASS.
+- `npm run build` PASS.
+- `git diff --check` clean (only expected CRLF advisory warnings).
+- Headless browser check: cards overlay one primary label on the image; detail pages render the light outlined primary badge and the "Also involves" line with the expected secondary labels; the category filter lists only primary categories present and its filtering logic remains primary-only.

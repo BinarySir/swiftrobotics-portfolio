@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import type { Project } from '../../types'
-import { categoryLabels, projectTypeLabels } from '../../data/siteConfig'
+import { categoryLabels } from '../../data/categories'
+import { projectTypeLabels } from '../../data/siteConfig'
 
 export function ProjectCard({ project }: { project: Project }) {
   const image = project.gallery[0]
@@ -27,10 +28,13 @@ export function ProjectCard({ project }: { project: Project }) {
           )}
         </div>
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-cyan/40 to-transparent" />
+        <span className="absolute left-3 top-3 z-10 max-w-[calc(100%-1.5rem)] border border-brand-border bg-white px-2.5 py-1 text-[11px] font-semibold uppercase leading-5 tracking-[0.08em] text-brand-text">
+          <span className="sr-only">Primary category: </span>
+          {categoryLabels[project.category]}
+        </span>
       </Link>
       <div className="flex flex-1 flex-col p-6">
         <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.08em]">
-          <span className="border border-brand-border bg-brand-light px-2.5 py-1 text-brand-text">{categoryLabels[project.category]}</span>
           <span className="text-brand-muted">{projectTypeLabels[project.projectType]}</span>
         </div>
         <h3 className="mt-4 font-heading text-xl font-bold leading-snug text-brand-text">

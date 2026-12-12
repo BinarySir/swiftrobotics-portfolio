@@ -5,7 +5,7 @@ import { EmptyState } from '../common/EmptyState'
 
 export function TeamGrid({ members }: { members: TeamMember[] }) {
   if (members.length === 0) {
-    return <EmptyState title="Team profiles coming soon" description="Approved team member profiles will be published here once available." />
+    return <EmptyState title="The Swift Robotics Team" description="From concept to solution, our team is dedicated to pushing the boundaries of what's possible." />
   }
   return (
     <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">

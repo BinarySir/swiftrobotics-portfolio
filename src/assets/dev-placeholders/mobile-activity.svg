@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600" role="img" aria-label="Mobile app activity feed placeholder screen">
+  <rect width="900" height="1600" fill="#0b121c"/>
+  <rect x="90" y="70" width="720" height="1460" rx="56" fill="#111a25" stroke="#2a3748" stroke-width="4"/>
+  <rect x="330" y="100" width="240" height="28" rx="14" fill="#1e2a3a"/>
+  <text x="150" y="210" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#8a98aa">SwiftRobotics demo</text>
+  <text x="150" y="275" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#eef4fb">Activity</text>
+  <text x="150" y="318" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#8a98aa">Mobile screen placeholder (portrait)</text>
+  <g>
+    <rect x="150" y="380" width="600" height="120" rx="18" fill="#172130"/>
+    <circle cx="205" cy="440" r="10" fill="#00d9ee"/>
+    <text x="245" y="435" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e6edf5">Sensor sync completed</text>
+    <text x="245" y="472" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6b7c90">8:42 AM - device online</text>
+
+    <rect x="150" y="520" width="600" height="120" rx="18" fill="#172130"/>
+    <circle cx="205" cy="580" r="10" fill="#34d399"/>
+    <text x="245" y="575" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e6edf5">Threshold check passed</text>
+    <text x="245" y="612" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6b7c90">8:15 AM - all readings normal</text>
+
+    <rect x="150" y="660" width="600" height="120" rx="18" fill="#172130"/>
+    <circle cx="205" cy="720" r="10" fill="#fbbf24"/>
+    <text x="245" y="715" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e6edf5">Maintenance reminder</text>
+    <text x="245" y="752" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6b7c90">Yesterday - scheduled check</text>
+
+    <rect x="150" y="800" width="600" height="120" rx="18" fill="#172130"/>
+    <circle cx="205" cy="860" r="10" fill="#00d9ee"/>
+    <text x="245" y="855" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e6edf5">Report generated</text>
+    <text x="245" y="892" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6b7c90">Yesterday - weekly summary</text>
+
+    <rect x="150" y="940" width="600" height="120" rx="18" fill="#172130"/>
+    <circle cx="205" cy="1000" r="10" fill="#34d399"/>
+    <text x="245" y="995" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e6edf5">Firmware update applied</text>
+    <text x="245" y="1032" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6b7c90">2 days ago - version 1.4.2</text>
+  </g>
+  <rect x="150" y="1140" width="600" height="96" rx="18" fill="#1b2634"/>
+  <text x="335" y="1200" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#00d9ee">View all activity</text>
+  <text x="250" y="1520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6b7c90">Replace with a real mobile screenshot</text>
+</svg>

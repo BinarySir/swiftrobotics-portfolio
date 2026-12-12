@@ -52,6 +52,7 @@ export type Project = {
   slug: string;
   title: string;
   category: ProjectCategory;
+  secondaryCategories?: ProjectCategory[];
   projectType: ProjectType;
   shortDescription: string;
   overview: string;
@@ -72,6 +73,9 @@ export type Project = {
 
 Rules:
 - `slug` must be unique.
+- `category` is the single primary category and must be one of the IDs in `src/data/categories.ts`.
+- `secondaryCategories` is optional. Every entry must be a valid category ID, must not repeat the primary category, and must not contain duplicates.
+- Only add a secondary category when another discipline is meaningfully involved in the project, not merely because a related technology appears in the stack.
 - `featured: true` is valid only when `published: true`.
 - `contribution` must accurately describe SwiftRobotics' role.
 - Only include demo/GitHub/documentation links that are real and authorized for public access.

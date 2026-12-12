@@ -1,5 +1,5 @@
 ﻿import type { ProjectCategory } from '../../types'
-import { categoryLabels } from '../../data/siteConfig'
+import { categoryLabels } from '../../data/categories'
 
 type FilterValue = 'all' | ProjectCategory
 type Props = {

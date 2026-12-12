@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" role="img" aria-label="Electronic sensor module detail placeholder">
+  <rect width="1600" height="1067" fill="#0d141d"/>
+  <g stroke="#141e2a" stroke-width="40">
+    <path d="M0 140H1600M0 340H1600M0 540H1600M0 740H1600M0 940H1600"/>
+  </g>
+  <rect x="250" y="180" width="1100" height="720" rx="22" fill="#1a3a2f" stroke="#2f7a5c" stroke-width="3"/>
+  <rect x="310" y="240" width="320" height="240" rx="10" fill="#101820" stroke="#3b4b5c"/>
+  <rect x="360" y="285" width="220" height="150" rx="6" fill="#0b1119" stroke="#00d9ee" stroke-width="3"/>
+  <text x="400" y="348" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#00d9ee">SENSOR</text>
+  <text x="415" y="388" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8a98aa">module</text>
+  <g stroke="#cbd5e1" stroke-width="5">
+    <line x1="630" y1="300" x2="800" y2="300"/>
+    <line x1="630" y1="340" x2="800" y2="340"/>
+    <line x1="630" y1="380" x2="760" y2="380"/>
+    <line x1="630" y1="420" x2="780" y2="420"/>
+  </g>
+  <rect x="820" y="250" width="460" height="200" rx="10" fill="#101820" stroke="#3b4b5c"/>
+  <g fill="#1e2a36">
+    <rect x="850" y="280" width="80" height="40" rx="4"/><rect x="950" y="280" width="80" height="40" rx="4"/><rect x="1050" y="280" width="80" height="40" rx="4"/><rect x="1150" y="280" width="80" height="40" rx="4"/>
+    <rect x="850" y="340" width="80" height="40" rx="4"/><rect x="950" y="340" width="80" height="40" rx="4"/><rect x="1050" y="340" width="80" height="40" rx="4"/><rect x="1150" y="340" width="80" height="40" rx="4"/>
+  </g>
+  <g fill="#1a2632" stroke="#314155">
+    <circle cx="450" cy="640" r="52"/>
+    <circle cx="620" cy="640" r="52"/>
+    <circle cx="790" cy="640" r="52"/>
+  </g>
+  <g stroke="#00d9ee" stroke-width="4" fill="none">
+    <circle cx="450" cy="640" r="20"/>
+    <circle cx="620" cy="640" r="20"/>
+    <circle cx="790" cy="640" r="20"/>
+  </g>
+  <text x="390" y="745" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#8a98aa">Connector array</text>
+  <text x="430" y="1000" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#8a98aa">Sensor module detail placeholder - replace with a real component photo</text>
+</svg>

@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react'
 import type { Project } from '../../types'
-import { categoryLabels, projectTypeLabels } from '../../data/siteConfig'
+import { categoryLabels, getSecondaryCategoryLabels } from '../../data/categories'
+import { projectTypeLabels, siteConfig } from '../../data/siteConfig'
 import { ProjectGallery } from './ProjectGallery'
 import { WhatsAppButton } from '../common/WhatsAppButton'
-import { siteConfig } from '../../data/siteConfig'
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -16,13 +16,24 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 export function ProjectDetailsLayout({ project }: { project: Project }) {
   const message = `${siteConfig.whatsappMessages.projectEnquiry} Project: ${project.title}.`
+  const secondaryCategoryLabels = getSecondaryCategoryLabels(project)
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start">
       <div>
         <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.08em]">
-          <span className="border border-brand-border bg-white px-2.5 py-1 text-brand-text">{categoryLabels[project.category]}</span>
+          <span className="max-w-full border border-brand-border bg-white px-2.5 py-1 leading-5 text-brand-text">
+            <span className="sr-only">Primary category: </span>
+            {categoryLabels[project.category]}
+          </span>
           <span className="text-brand-muted">{projectTypeLabels[project.projectType]}</span>
         </div>
+        {secondaryCategoryLabels.length > 0 && (
+          <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm leading-6 text-brand-muted">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.08em]">Also involves</span>
+            <span aria-hidden="true" className="h-px w-4 bg-brand-border" />
+            <span className="font-medium text-brand-text">{secondaryCategoryLabels.join(' · ')}</span>
+          </p>
+        )}
         <h1 className="mt-5 font-heading text-4xl font-extrabold leading-tight text-brand-text sm:text-5xl">{project.title}</h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-brand-muted">{project.shortDescription}</p>
 
