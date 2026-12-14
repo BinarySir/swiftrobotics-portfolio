@@ -118,7 +118,7 @@ export const projects: Project[] = [
       },
     ],
     contribution: 'Team member: SwiftRobotics supported prototype implementation, integration, and troubleshooting. Replace with actual contribution.',
-    featured: true,
+    featured: false,
     published: true,
 
   },
