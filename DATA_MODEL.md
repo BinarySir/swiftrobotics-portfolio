@@ -129,13 +129,17 @@ Team profiles appear on the About page only. Publish only approved names, bios, 
 Use a central `siteConfig.ts` with a shape similar to:
 
 ```ts
+export type ContactNumber = {
+  id: string;
+  phone: string; // display/international format, e.g. +234...
+};
+
 export type SiteConfig = {
   name: string;
   tagline: string;
   logoPath: string;
   contacts: {
-    whatsappPrimary: string;
-    whatsappSecondary: string;
+    numbers: ContactNumber[];
   };
   whatsappMessages: {
     general: string;
@@ -155,8 +159,10 @@ Initial approved values:
 - `name`: `SwiftRobotics`
 - `tagline`: `Turning Ideas Into Practical Technology Solutions.`
 - `logoPath`: `src/assets/logo/swiftrobotics-logo.webp` after placing the supplied original logo there. The supplied file is a 640 × 640 RGB WebP with a black background (not transparent); preserve it and use it proportionally.
-- `contacts.whatsappPrimary`: `+2347019789973`
-- `contacts.whatsappSecondary`: `+2348154536130`
+- `contacts.numbers` (each supports WhatsApp and telephone links), in this order:
+  1. `+2348152921626` (primary / default CTA)
+  2. `+2347019789973`
+  3. `+2349152729015`
 - Domain: none acquired yet; do not add a fictional URL.
 - Email and social links: omit until supplied and verified.
 

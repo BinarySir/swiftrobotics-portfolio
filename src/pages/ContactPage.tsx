@@ -2,7 +2,7 @@
 import { Container } from '../components/common/Container'
 import { PageHero } from '../components/common/PageHero'
 import { SectionHeading } from '../components/common/SectionHeading'
-import { siteConfig } from '../data/siteConfig'
+import { primaryContact, siteConfig } from '../data/siteConfig'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 import { Reveal } from '../components/common/Reveal'
 
@@ -13,9 +13,8 @@ const prompts = [
 ]
 
 export function ContactPage() {
-  const primaryUrl = buildWhatsAppUrl(siteConfig.contacts.whatsappPrimary, siteConfig.whatsappMessages.general)
-  const secondaryUrl = buildWhatsAppUrl(siteConfig.contacts.whatsappSecondary, siteConfig.whatsappMessages.general)
-  const projectUrl = buildWhatsAppUrl(siteConfig.contacts.whatsappPrimary, siteConfig.whatsappMessages.projectEnquiry)
+  const primaryUrl = buildWhatsAppUrl(primaryContact.phone, siteConfig.whatsappMessages.general)
+  const projectUrl = buildWhatsAppUrl(primaryContact.phone, siteConfig.whatsappMessages.projectEnquiry)
 
   return (
     <div>
@@ -41,31 +40,28 @@ export function ContactPage() {
       />
 
       <section className="bg-brand-light">
-        <Container className="grid gap-10 py-16 lg:grid-cols-[0.95fr_1.05fr] lg:py-20">
+        <Container className="grid gap-10 py-16 lg:py-20 xl:grid-cols-[1.2fr_0.8fr]">
           <Reveal>
             <div>
               <SectionHeading
                 eyebrow="Contact options"
                 title="Choose how to reach us."
-                description="WhatsApp is the fastest way to start a conversation. Email us if you prefer to share more detail."
+                description="Chat with any of our official WhatsApp numbers. Email us if you prefer to share more detail."
               />
-              <div className="mt-8 space-y-4">
-                <a href={primaryUrl} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
-                  <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-darkAlt text-brand-cyan ring-1 ring-white/5"><Phone size={18} aria-hidden="true" /></span>
-                  <div>
-                    <p className="text-sm font-semibold text-brand-text">WhatsApp</p>
-                    <p className="mt-1 text-sm font-semibold text-brand-text">{siteConfig.contacts.whatsappPrimary}</p>
-                    <p className="mt-3 text-sm font-medium text-brand-text">Open chat <span aria-hidden="true" className="inline-block text-brand-cyan transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span></p>
-                  </div>
-                </a>
-                <a href={secondaryUrl} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
-                  <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-darkAlt text-brand-cyan ring-1 ring-white/5"><Phone size={18} aria-hidden="true" /></span>
-                  <div>
-                    <p className="text-sm font-semibold text-brand-text">WhatsApp</p>
-                    <p className="mt-1 text-sm font-semibold text-brand-text">{siteConfig.contacts.whatsappSecondary}</p>
-                    <p className="mt-3 text-sm font-medium text-brand-text">Open chat <span aria-hidden="true" className="inline-block text-brand-cyan transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span></p>
-                  </div>
-                </a>
+              <div className="mt-8 grid gap-4 md:grid-cols-2">
+                {siteConfig.contacts.numbers.map((contact) => {
+                  const whatsappUrl = buildWhatsAppUrl(contact.phone, siteConfig.whatsappMessages.general)
+                  return (
+                    <a key={contact.id} href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
+                      <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-darkAlt text-brand-cyan ring-1 ring-white/5"><Phone size={18} aria-hidden="true" /></span>
+                      <div className="min-w-0">
+                        <p className="text-sm font-semibold text-brand-text">WhatsApp</p>
+                        <p className="mt-1 break-all text-sm font-semibold text-brand-text">{contact.phone}</p>
+                        <p className="mt-3 text-sm font-medium text-brand-text">Open chat <span aria-hidden="true" className="inline-block text-brand-cyan transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span></p>
+                      </div>
+                    </a>
+                  )
+                })}
                 {siteConfig.email && (
                   <a href={`mailto:${siteConfig.email}`} className="group flex items-start gap-4 border border-brand-border bg-white p-5 shadow-panel transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-cyan/30 hover:shadow-lift">
                     <span className="mt-0.5 inline-flex h-10 w-10 flex-none items-center justify-center rounded-md bg-brand-darkAlt text-brand-cyan ring-1 ring-white/5"><Mail size={18} aria-hidden="true" /></span>
@@ -99,9 +95,24 @@ export function ContactPage() {
           </Reveal>
         </Container>
       </section>
+
+      <section id="project-ownership-disclaimer" className="scroll-mt-24 border-t border-brand-border bg-white">
+        <Container className="py-14 lg:py-16">
+          <Reveal>
+            <div className="max-w-3xl">
+              <p className="eyebrow text-brand-muted">Legal &amp; attribution</p>
+              <h2 className="mt-4 font-heading text-3xl font-extrabold leading-tight text-brand-text">Project Ownership &amp; Attribution</h2>
+              <div className="mt-6 space-y-4 text-sm leading-7 text-brand-muted">
+                <p>The projects showcased on this website are presented for portfolio, demonstration, and informational purposes. Unless explicitly stated otherwise, SwiftRobotics does not claim ownership of the original ideas, intellectual property, or underlying projects featured here.</p>
+                <p>Some of these projects were developed by individuals, students, clients, or collaborators with varying levels of assistance, guidance, design, development, implementation, or technical support from SwiftRobotics.</p>
+                <p>Our inclusion of a project in this portfolio is intended to showcase our team's capabilities and the specific contributions we made, not to imply that we are the sole creators or owners of the entire project.</p>
+                <p>Project ownership, authorship, and individual contributions remain with their respective rightful owners and contributors, subject to any applicable agreements.</p>
+                <p>If you have any questions, concerns, or requests regarding a project featured on this website, including its ownership, attribution, or presentation, please contact us through any of the official phone or WhatsApp numbers provided on our Contact page.</p>
+              </div>
+            </div>
+          </Reveal>
+        </Container>
+      </section>
     </div>
   )
 }
-
-
-

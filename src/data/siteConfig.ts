@@ -7,9 +7,11 @@ export const siteConfig: SiteConfig = {
   logoPath: logo,
   email: 'contactswiftrobotics@gmail.com',
   contacts: {
-    whatsappPrimary: '+2348152921626',
-    
-    whatsappSecondary: '+2347019789973',
+    numbers: [
+      { id: 'primary', phone: '+2348152921626' },
+      { id: 'secondary', phone: '+2347019789973' },
+      { id: 'tertiary', phone: '+2349152729015' },
+    ],
   },
   whatsappMessages: {
     general:
@@ -18,6 +20,8 @@ export const siteConfig: SiteConfig = {
       "Hello SwiftRobotics, I would like to discuss a project with your team.",
   },
 }
+
+export const primaryContact = siteConfig.contacts.numbers[0]
 
 export const projectTypeLabels: Record<Project['projectType'], string> = {
   team: 'Team project',

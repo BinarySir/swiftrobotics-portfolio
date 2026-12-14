@@ -65,13 +65,17 @@ export type TeamMember = {
   isDevelopmentPlaceholder?: boolean
 }
 
+export type ContactNumber = {
+  id: string
+  phone: string
+}
+
 export type SiteConfig = {
   name: string
   tagline: string
   logoPath: string
   contacts: {
-    whatsappPrimary: string
-    whatsappSecondary: string
+    numbers: ContactNumber[]
   }
   whatsappMessages: {
     general: string

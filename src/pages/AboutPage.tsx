@@ -5,7 +5,7 @@ import { TeamGrid } from '../components/team/TeamGrid'
 import { Button } from '../components/common/Button'
 import { getVisibleTeamMembers } from '../data/team'
 import { getPublishedServices } from '../data/services'
-import { siteConfig } from '../data/siteConfig'
+import { primaryContact, siteConfig } from '../data/siteConfig'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 import { Reveal } from '../components/common/Reveal'
 
@@ -18,7 +18,7 @@ const values = [
 export function AboutPage() {
   const members = getVisibleTeamMembers()
   const services = getPublishedServices()
-  const whatsappUrl = buildWhatsAppUrl(siteConfig.contacts.whatsappPrimary, siteConfig.whatsappMessages.general)
+  const whatsappUrl = buildWhatsAppUrl(primaryContact.phone, siteConfig.whatsappMessages.general)
 
   return (
     <div>

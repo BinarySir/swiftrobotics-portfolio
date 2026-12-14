@@ -1,5 +1,5 @@
 ﻿import { MessageCircle } from 'lucide-react'
-import { siteConfig } from '../../data/siteConfig'
+import { primaryContact, siteConfig } from '../../data/siteConfig'
 import { buildWhatsAppUrl } from '../../utils/whatsapp'
 
 type Props = {
@@ -13,7 +13,7 @@ type Props = {
 export function WhatsAppButton({
   label = 'Chat on WhatsApp',
   message = siteConfig.whatsappMessages.general,
-  number = siteConfig.contacts.whatsappPrimary,
+  number = primaryContact.phone,
   variant = 'primary',
   className = '',
 }: Props) {

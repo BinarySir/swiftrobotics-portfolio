@@ -8,7 +8,7 @@ import { HeroVisual } from '../components/common/HeroVisual'
 import { Reveal } from '../components/common/Reveal'
 import { getFeaturedProjects } from '../data/projects'
 import { getPublishedServices } from '../data/services'
-import { siteConfig } from '../data/siteConfig'
+import { primaryContact, siteConfig } from '../data/siteConfig'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 
 const reasons = [
@@ -20,7 +20,7 @@ const reasons = [
 export function HomePage() {
   const featured = getFeaturedProjects().slice(0, 3)
   const services = getPublishedServices()
-  const whatsappUrl = buildWhatsAppUrl(siteConfig.contacts.whatsappPrimary, siteConfig.whatsappMessages.general)
+  const whatsappUrl = buildWhatsAppUrl(primaryContact.phone, siteConfig.whatsappMessages.general)
 
   return (
     <div>

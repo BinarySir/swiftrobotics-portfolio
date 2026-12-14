@@ -1,13 +1,13 @@
 ﻿import { NavLink } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import { useState } from 'react'
-import { navItems, siteConfig } from '../../data/siteConfig'
+import { navItems, primaryContact, siteConfig } from '../../data/siteConfig'
 import { buildWhatsAppUrl } from '../../utils/whatsapp'
 import { Container } from '../common/Container'
 
 export function Navbar() {
   const [open, setOpen] = useState(false)
-  const whatsappUrl = buildWhatsAppUrl(siteConfig.contacts.whatsappPrimary, siteConfig.whatsappMessages.general)
+  const whatsappUrl = buildWhatsAppUrl(primaryContact.phone, siteConfig.whatsappMessages.general)
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-brand-dark shadow-[0_1px_0_rgba(255,255,255,0.04)]">

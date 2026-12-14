@@ -1,4 +1,4 @@
-﻿# SwiftRobotics Ã¢â‚¬â€ Project Status
+# SwiftRobotics Ã¢â‚¬â€ Project Status
 
 > Update this document after every meaningful implementation phase. Record what is actually complete; do not mark work complete based only on intention.
 
@@ -15,8 +15,9 @@
 
 | Item | Current value/status |
 |---|---|
-| Primary WhatsApp | `+2347019789973` |
-| Secondary WhatsApp | `+2348154536130` |
+| Primary WhatsApp/phone | `+2348152921626` |
+| Secondary WhatsApp/phone | `+2347019789973` |
+| Third WhatsApp/phone | `+2349152729015` |
 | Domain | Not acquired yet |
 | Logo | Original `swiftrobotics-logo.webp` supplied; 640 Ãƒâ€” 640 RGB WebP with black background |
 | Initial project target | 6Ã¢â‚¬â€œ10 real projects |
@@ -232,8 +233,8 @@ ode node_modules/vite/bin/vite.js build — PASS (production build).
 - No href="#", empty hrefs, console.log, or debugger found in src.
 
 ### WhatsApp checks (executed, passed)
-- Centralized numbers in src/data/siteConfig.ts: primary +2347019789973, secondary +2348154536130.
-- URL builder verified by Node execution (src/utils/whatsapp.ts logic): produces https://wa.me/2347019789973?... and https://wa.me/2348154536130?... with encoded prefilled general/project messages.
+- Centralized numbers in src/data/siteConfig.ts: +2348152921626, +2347019789973, +2349152729015 (confirmed order).
+- URL builder verified by Node execution (src/utils/whatsapp.ts logic): produces https://wa.me/2348152921626?... and https://wa.me/2347019789973?... with encoded prefilled general/project messages.
 - Contact page exposes both numbers; project detail CTA includes project title in prefilled message.
 
 ### Accessibility/motion checks (code review, passed)
@@ -355,3 +356,41 @@ The data model and `ProjectDetailsLayout` already passed the full `gallery` arra
 - `npm run build` PASS.
 - `git diff --check` clean (only expected CRLF advisory warnings).
 - Headless browser check: cards overlay one primary label on the image; detail pages render the light outlined primary badge and the "Also involves" line with the expected secondary labels; the category filter lists only primary categories present and its filtering logic remains primary-only.
+
+## 17. Contact expansion and ownership disclaimer (2026-12-14)
+
+### What changed
+- `src/types/index.ts` / `src/data/siteConfig.ts`: replaced the two flat WhatsApp number strings with a single structured `contacts.numbers` array (`id`, `phone`). Official numbers are now `+2348152921626` (primary), `+2347019789973`, and `+2349152729015`. `primaryContact` is exported for the default CTA.
+- `src/utils/whatsapp.ts`: added `buildTelUrl()` for direct `tel:+<number>` links; `buildWhatsAppUrl()` continues to strip formatting and build `https://wa.me/<digits>?text=...`.
+- `src/pages/ContactPage.tsx`: all three numbers render as cards, each with working WhatsApp and Call actions. Email and project-enquiry CTA retained. Added the full Project Ownership & Attribution disclaimer in a dedicated section with id `project-ownership-disclaimer` (scroll-margin for the sticky header).
+- `src/components/layout/Footer.tsx`: all three numbers listed once each with compact WhatsApp/Call links, plus a Project Ownership Disclaimer link to `/contact#project-ownership-disclaimer`. Existing branding/navigation preserved.
+- Consumers updated to the new structured config: `HomePage`, `AboutPage`, `Navbar`, `ProjectDetailsPage`, `WhatsAppButton`.
+- Docs updated: `DATA_MODEL.md`, `COMPONENT_ARCHITECTURE.md`, `README.md`.
+
+### Verification (executed, passed)
+- `npm run typecheck` PASS.
+- `npm run lint` PASS.
+- `npm run build` PASS.
+- `git diff --check` clean (LF/CRLF advisory warnings only).
+- WhatsApp URLs use digits only; tel URLs preserve the leading `+`. Actual utility output verified for all three numbers.
+
+### Notes
+- Project detail pages continue to use each project's `contribution` field; the general disclaimer complements, and does not replace, per-project attribution.
+- No existing contact method removed; no dependencies added.
+
+## 18. Contact page WhatsApp restoration and 2x2 layout (2026-12-14)
+
+### What changed
+- Confirmed official numbers and order everywhere: `+2348152921626`, `+2347019789973`, `+2349152729015`. The previously supplied alternative number was removed from the centralized config and docs.
+- `src/types/index.ts` / `src/data/siteConfig.ts`: `ContactNumber` is now `{ id, phone }`; the unused display-label field was removed so no priority labels exist in the data or UI.
+- `src/pages/ContactPage.tsx`: restored the former WhatsApp-only card presentation (phone icon, "WhatsApp", number, "Open chat →"). Removed the separate WhatsApp/Call buttons and priority labels. The three WhatsApp cards plus the email card now form a responsive 2x2 grid (`md:grid-cols-2`), and the section becomes two columns only at `xl` so the grid has enough width. The "Before You Message" panel is retained alongside the grid at large sizes.
+- `src/components/layout/Footer.tsx`: unchanged structurally; it consumes the centralized config, so it shows all three numbers in the confirmed order and retains WhatsApp and Call actions.
+- Full Project Ownership & Attribution disclaimer remains on the Contact page; the Footer link to `/contact#project-ownership-disclaimer` remains.
+- Docs updated: `AGENTS.md`, `DATA_MODEL.md`, `COMPONENT_ARCHITECTURE.md`, `README.md`.
+
+### Verification (executed, passed)
+- `npm run typecheck` PASS.
+- `npm run lint` PASS.
+- `npm run build` PASS.
+- `git diff --check` clean (LF/CRLF advisory warnings only).
+- Actual utility output verified: WhatsApp URLs use digits only (`https://wa.me/2348152921626...`) and tel URLs preserve the leading `+` (`tel:+2348152921626`).

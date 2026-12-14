@@ -1,11 +1,10 @@
-﻿import { NavLink } from 'react-router-dom'
+﻿import { Link, NavLink } from 'react-router-dom'
+import { MessageCircle, Phone } from 'lucide-react'
 import { Container } from '../common/Container'
 import { siteConfig } from '../../data/siteConfig'
-import { buildWhatsAppUrl } from '../../utils/whatsapp'
+import { buildTelUrl, buildWhatsAppUrl } from '../../utils/whatsapp'
 
 export function Footer() {
-  const primary = buildWhatsAppUrl(siteConfig.contacts.whatsappPrimary, siteConfig.whatsappMessages.general)
-  const secondary = buildWhatsAppUrl(siteConfig.contacts.whatsappSecondary, siteConfig.whatsappMessages.general)
   return (
     <footer className="border-t border-white/10 bg-[#0a101a] text-slate-300">
       <Container className="grid gap-10 py-14 md:grid-cols-[1.2fr_0.8fr_1fr]">
@@ -29,12 +28,31 @@ export function Footer() {
         </div>
         <div>
           <p className="font-heading text-sm font-semibold text-white">Contact</p>
-          <ul className="mt-4 space-y-3 text-sm">
-            <li><a className="transition-colors hover:text-white" href={primary} target="_blank" rel="noopener noreferrer">WhatsApp/Phone: {siteConfig.contacts.whatsappPrimary}</a></li>
-            <li><a className="transition-colors hover:text-white" href={secondary} target="_blank" rel="noopener noreferrer">WhatsApp/Phone: {siteConfig.contacts.whatsappSecondary}</a></li>
-            {siteConfig.email && <li><a className="break-all transition-colors hover:text-white" href={`mailto:${siteConfig.email}`}>Email: {siteConfig.email}</a></li>}
+          <ul className="mt-4 space-y-4 text-sm">
+            {siteConfig.contacts.numbers.map((contact) => {
+              const whatsappUrl = buildWhatsAppUrl(contact.phone, siteConfig.whatsappMessages.general)
+              return (
+                <li key={contact.id}>
+                  <p className="font-medium text-slate-200">{contact.phone}</p>
+                  <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
+                    <a className="inline-flex items-center gap-1 text-slate-400 transition-colors hover:text-white" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                      <MessageCircle size={13} aria-hidden="true" /> WhatsApp
+                    </a>
+                    <a className="inline-flex items-center gap-1 text-slate-400 transition-colors hover:text-white" href={buildTelUrl(contact.phone)}>
+                      <Phone size={13} aria-hidden="true" /> Call
+                    </a>
+                  </div>
+                </li>
+              )
+            })}
+            {siteConfig.email && (
+              <li><a className="break-all transition-colors hover:text-white" href={`mailto:${siteConfig.email}`}>Email: {siteConfig.email}</a></li>
+            )}
           </ul>
           <p className="mt-5 text-xs leading-5 text-slate-500">For project enquiries, include your goal, timeline, and any relevant context.</p>
+          <Link to="/contact#project-ownership-disclaimer" className="mt-3 inline-flex text-xs font-medium text-slate-400 transition-colors hover:text-white">
+            Project Ownership Disclaimer
+          </Link>
         </div>
       </Container>
       <div className="border-t border-white/10">
@@ -46,4 +64,3 @@ export function Footer() {
     </footer>
   )
 }
-

@@ -68,11 +68,11 @@ vercel.json                  # SPA rewrite for React Router deep links
 
 Edit `src/data/siteConfig.ts`:
 
-- `contacts.whatsappPrimary` / `contacts.whatsappSecondary` (keep full international format, e.g. `+234...`)
+- `contacts.numbers` — each entry has `id` and `phone` (keep full international format, e.g. `+234...`). Numbers are shown on the Contact page as WhatsApp cards and in the Footer with both WhatsApp and telephone links.
 - `whatsappMessages.general` / `whatsappMessages.projectEnquiry`
 - `name`, `tagline`, `logoPath` only when intentionally changing brand config
 
-Do not scatter WhatsApp numbers through components; use `siteConfig` and `src/utils/whatsapp.ts`.
+Do not scatter phone numbers through components; use `siteConfig` and `src/utils/whatsapp.ts` (`buildWhatsAppUrl` and `buildTelUrl`).
 
 ### Projects
 

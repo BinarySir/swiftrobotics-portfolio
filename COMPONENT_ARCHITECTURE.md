@@ -118,15 +118,17 @@ src/
 ## 6. WhatsApp behavior
 
 Keep numbers and message templates in `data/siteConfig.ts`. A small utility may:
-1. Normalize a configured number by removing `+`, spaces, parentheses and hyphens.
+1. Normalize a configured number by removing `+`, spaces, parentheses and hyphens for WhatsApp.
 2. URL-encode the prefilled message.
 3. Build a `https://wa.me/<digits>?text=<encoded-message>` URL.
+4. Build a `tel:+<digits>` URL for direct calls (preserve the leading `+`).
 
-Configured contacts:
-- Primary: `+2347019789973`
-- Secondary: `+2348154536130`
+Configured contacts (all support WhatsApp and telephone), in order:
+- `+2348152921626` (primary / default CTA)
+- `+2347019789973`
+- `+2349152729015`
 
-The primary number is the default CTA destination; the secondary number is an alternate. Do not hardcode either number in individual page components.
+The primary number is the default CTA destination; the others are alternates. Do not hardcode any number in individual page components.
 
 ## 7. Contact form policy
 

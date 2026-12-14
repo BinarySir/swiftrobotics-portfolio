@@ -7,3 +7,7 @@ export function buildWhatsAppUrl(number: string, message: string): string {
   const text = encodeURIComponent(message)
   return `https://wa.me/${digits}?text=${text}`
 }
+
+export function buildTelUrl(number: string): string {
+  return `tel:${number.replace(/[^\d+]/g, '')}`
+}

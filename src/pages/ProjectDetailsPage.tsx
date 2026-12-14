@@ -5,7 +5,7 @@ import { ProjectDetailsLayout } from '../components/projects/ProjectDetailsLayou
 import { ProjectCard } from '../components/projects/ProjectCard'
 import { getProjectBySlug, getRelatedProjects } from '../data/projects'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
-import { siteConfig } from '../data/siteConfig'
+import { primaryContact, siteConfig } from '../data/siteConfig'
 import { Reveal } from '../components/common/Reveal'
 
 export function ProjectDetailsPage() {
@@ -23,7 +23,7 @@ export function ProjectDetailsPage() {
             <Link to="/projects" className="inline-flex items-center gap-2 rounded-md bg-brand-dark px-5 py-3 text-sm font-semibold text-white hover:bg-brand-darkSoft transition-colors">
               <ArrowLeft size={16} aria-hidden="true" /> Back to projects
             </Link>
-            <a href={buildWhatsAppUrl(siteConfig.contacts.whatsappPrimary, siteConfig.whatsappMessages.general)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center rounded-md border border-brand-border bg-white px-5 py-3 text-sm font-semibold text-brand-text hover:border-brand-dark/20">
+            <a href={buildWhatsAppUrl(primaryContact.phone, siteConfig.whatsappMessages.general)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center rounded-md border border-brand-border bg-white px-5 py-3 text-sm font-semibold text-brand-text hover:border-brand-dark/20">
               Contact SwiftRobotics
             </a>
           </div>

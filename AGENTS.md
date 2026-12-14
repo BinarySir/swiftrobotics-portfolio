@@ -63,10 +63,12 @@ Do not add authentication, an admin dashboard, payments, client portals, trackin
 ## 5. Business and content facts
 
 ### Contact configuration
-- Primary WhatsApp: `+2347019789973`
-- Secondary WhatsApp: `+2348154536130`
-- Store both centrally in `siteConfig.ts`; do not scatter numbers through components.
-- Use the primary number for the default WhatsApp CTA and expose the secondary contact as an alternate contact where appropriate.
+- Official contact numbers, in order:
+  1. `+2348152921626`
+  2. `+2347019789973`
+  3. `+2349152729015`
+- Store all three centrally in `siteConfig.ts`; do not scatter numbers through components.
+- Use the first number as the primary/default WhatsApp CTA and expose the others as alternate contacts.
 - Convert numbers to WhatsApp URL format by removing the leading `+` and any formatting characters. Do not alter the underlying numbers.
 - Use clear, prefilled message templates appropriate to general enquiries and project enquiries.
 - Do not invent an email address, social account, street address, or other contact detail.
