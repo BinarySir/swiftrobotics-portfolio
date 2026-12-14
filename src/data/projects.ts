@@ -390,9 +390,8 @@ export const projects: Project[] = [
       }
     ],
   contribution: 'Team member: designed the mixed-methods study, conducted literature review and theoretical framing, developed the survey instrument, performed qualitative coding of platform documents, analysed survey data, and wrote the complete research report.',
-  featured: false,
+  featured: true,
   published: true,
-  isDevelopmentPlaceholder: true,
 }
 
 
